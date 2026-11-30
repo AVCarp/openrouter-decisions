@@ -10,7 +10,7 @@
   {
     "id": "baseten/bison-1",
     "name": "Baseten: Bison 1",
-    "context_length": 32768,
+    "context_length": 135168,
     "pricing": {
       "prompt": "0.0000001"
     }
