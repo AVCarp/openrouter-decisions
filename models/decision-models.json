@@ -92,7 +92,7 @@
     "name": "HeyGen: HeyGen Decision 1",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000007"
+      "prompt": "0.00000014"
     }
   },
   {
@@ -100,7 +100,7 @@
     "name": "HeyGen: HeyGen Decision 1 Turbo",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000042000000003"
+      "prompt": "0.00000009"
     }
   },
   {
@@ -130,6 +130,14 @@
   {
     "id": "liquid/d1.2-ultra",
     "name": "LiquidAI: d1.2-ultra",
+    "context_length": 65536,
+    "pricing": {
+      "prompt": "0.000000042"
+    }
+  },
+  {
+    "id": "liquid/d1.3-ultra",
+    "name": "LiquidAI: d1.3-ultra",
     "context_length": 65536,
     "pricing": {
       "prompt": "0.000000042"
