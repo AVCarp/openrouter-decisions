@@ -64,6 +64,14 @@
     }
   },
   {
+    "id": "cloudflare/clef-2",
+    "name": "Cloudflare: Clef 2",
+    "context_length": 65536,
+    "pricing": {
+      "prompt": "0.00000024"
+    }
+  },
+  {
     "id": "cloudflare/clef-flash",
     "name": "Cloudflare: Clef Flash",
     "context_length": 24576,
@@ -125,14 +133,6 @@
     "context_length": 65536,
     "pricing": {
       "prompt": "0.00000002"
-    }
-  },
-  {
-    "id": "liquid/d1.2-ultra",
-    "name": "LiquidAI: d1.2-ultra",
-    "context_length": 65536,
-    "pricing": {
-      "prompt": "0.000000042"
     }
   },
   {
