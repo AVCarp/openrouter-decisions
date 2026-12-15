@@ -26,7 +26,7 @@
   {
     "id": "baseten/groundhog-1",
     "name": "Baseten: Groundhog 1",
-    "context_length": 16384,
+    "context_length": 131072,
     "pricing": {
       "prompt": "0.000000035"
     }
@@ -60,7 +60,7 @@
     "name": "Cloudflare: Clef",
     "context_length": 65537,
     "pricing": {
-      "prompt": "0.00000024"
+      "prompt": "0.000000192"
     }
   },
   {
@@ -160,6 +160,14 @@
     }
   },
   {
+    "id": "morph/prism",
+    "name": "Morph: Prism",
+    "context_length": 16384,
+    "pricing": {
+      "prompt": "0.000000042"
+    }
+  },
+  {
     "id": "morph/reflex",
     "name": "Morph: Reflex",
     "context_length": 65536,
@@ -178,6 +186,14 @@
   {
     "id": "nace-ai/drex-max-finance",
     "name": "Nace.AI: Drex Max Finance",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.00000006"
+    }
+  },
+  {
+    "id": "nace-ai/drex-max-v2",
+    "name": "Nace.AI: Drex Max v2",
     "context_length": 262144,
     "pricing": {
       "prompt": "0.00000006"

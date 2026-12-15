@@ -414,6 +414,22 @@
     },
     {
       "provider": "openrouter-decisions",
+      "id": "morph/prism",
+      "name": "Morph: Prism",
+      "capabilities": {
+        "questionTypes": [
+          "boolean",
+          "choice",
+          "score"
+        ],
+        "maxQuestions": 256,
+        "maxChoiceAlternatives": 255,
+        "maxScoreLevels": 10,
+        "confidence": "provider-specific"
+      }
+    },
+    {
+      "provider": "openrouter-decisions",
       "id": "morph/reflex",
       "name": "Morph: Reflex",
       "capabilities": {
@@ -448,6 +464,22 @@
       "provider": "openrouter-decisions",
       "id": "nace-ai/drex-max-finance",
       "name": "Nace.AI: Drex Max Finance",
+      "capabilities": {
+        "questionTypes": [
+          "boolean",
+          "choice",
+          "score"
+        ],
+        "maxQuestions": 256,
+        "maxChoiceAlternatives": 255,
+        "maxScoreLevels": 10,
+        "confidence": "provider-specific"
+      }
+    },
+    {
+      "provider": "openrouter-decisions",
+      "id": "nace-ai/drex-max-v2",
+      "name": "Nace.AI: Drex Max v2",
       "capabilities": {
         "questionTypes": [
           "boolean",
@@ -749,5 +781,5 @@
       }
     }
   ],
-  "version": "0.1.30"
+  "version": "0.1.31"
 }
