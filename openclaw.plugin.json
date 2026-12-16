@@ -286,6 +286,22 @@
     },
     {
       "provider": "openrouter-decisions",
+      "id": "google/gemini-decision-2",
+      "name": "Google: Gemini Decision 2",
+      "capabilities": {
+        "questionTypes": [
+          "boolean",
+          "choice",
+          "score"
+        ],
+        "maxQuestions": 256,
+        "maxChoiceAlternatives": 255,
+        "maxScoreLevels": 10,
+        "confidence": "provider-specific"
+      }
+    },
+    {
+      "provider": "openrouter-decisions",
       "id": "heygen/heygen-decision-1",
       "name": "HeyGen: HeyGen Decision 1",
       "capabilities": {
@@ -352,6 +368,22 @@
       "provider": "openrouter-decisions",
       "id": "liquid/d1.2",
       "name": "LiquidAI: d1.2",
+      "capabilities": {
+        "questionTypes": [
+          "boolean",
+          "choice",
+          "score"
+        ],
+        "maxQuestions": 256,
+        "maxChoiceAlternatives": 255,
+        "maxScoreLevels": 10,
+        "confidence": "provider-specific"
+      }
+    },
+    {
+      "provider": "openrouter-decisions",
+      "id": "liquid/d1.3",
+      "name": "LiquidAI: d1.3",
       "capabilities": {
         "questionTypes": [
           "boolean",
@@ -494,8 +526,8 @@
     },
     {
       "provider": "openrouter-decisions",
-      "id": "nace-ai/drex-v1.5",
-      "name": "Nace.AI: Drex v1.5",
+      "id": "nvidia/nemotron-3.5-decision-8b",
+      "name": "NVIDIA: Nemotron 3.5 Decision 8B",
       "capabilities": {
         "questionTypes": [
           "boolean",
@@ -510,8 +542,8 @@
     },
     {
       "provider": "openrouter-decisions",
-      "id": "nace-ai/drex-v2.0",
-      "name": "Nace.AI: Drex v2.0",
+      "id": "nvidia/nemotron-3.5-decision-8b:free",
+      "name": "NVIDIA: Nemotron 3.5 Decision 8B (free)",
       "capabilities": {
         "questionTypes": [
           "boolean",
@@ -781,5 +813,5 @@
       }
     }
   ],
-  "version": "0.1.31"
+  "version": "0.1.32"
 }

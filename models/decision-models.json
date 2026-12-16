@@ -96,6 +96,14 @@
     }
   },
   {
+    "id": "google/gemini-decision-2",
+    "name": "Google: Gemini Decision 2",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.0000001"
+    }
+  },
+  {
     "id": "heygen/heygen-decision-1",
     "name": "HeyGen: HeyGen Decision 1",
     "context_length": 262144,
@@ -130,6 +138,14 @@
   {
     "id": "liquid/d1.2",
     "name": "LiquidAI: d1.2",
+    "context_length": 65536,
+    "pricing": {
+      "prompt": "0.00000002"
+    }
+  },
+  {
+    "id": "liquid/d1.3",
+    "name": "LiquidAI: d1.3",
     "context_length": 65536,
     "pricing": {
       "prompt": "0.00000002"
@@ -200,19 +216,19 @@
     }
   },
   {
-    "id": "nace-ai/drex-v1.5",
-    "name": "Nace.AI: Drex v1.5",
+    "id": "nvidia/nemotron-3.5-decision-8b",
+    "name": "NVIDIA: Nemotron 3.5 Decision 8B",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000004"
+      "prompt": "0.000000042"
     }
   },
   {
-    "id": "nace-ai/drex-v2.0",
-    "name": "Nace.AI: Drex v2.0",
+    "id": "nvidia/nemotron-3.5-decision-8b:free",
+    "name": "NVIDIA: Nemotron 3.5 Decision 8B (free)",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000006"
+      "prompt": "0"
     }
   },
   {
