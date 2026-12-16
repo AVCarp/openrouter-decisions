@@ -350,6 +350,22 @@
     },
     {
       "provider": "openrouter-decisions",
+      "id": "langchain/raven-1",
+      "name": "LangChain: Raven 1",
+      "capabilities": {
+        "questionTypes": [
+          "boolean",
+          "choice",
+          "score"
+        ],
+        "maxQuestions": 256,
+        "maxChoiceAlternatives": 255,
+        "maxScoreLevels": 10,
+        "confidence": "provider-specific"
+      }
+    },
+    {
+      "provider": "openrouter-decisions",
       "id": "liquid/d1-ultra",
       "name": "LiquidAI: d1-ultra",
       "capabilities": {
@@ -813,5 +829,5 @@
       }
     }
   ],
-  "version": "0.1.32"
+  "version": "0.1.33"
 }

@@ -128,6 +128,14 @@
     }
   },
   {
+    "id": "langchain/raven-1",
+    "name": "LangChain: Raven 1",
+    "context_length": 5000000,
+    "pricing": {
+      "prompt": "0.0000000025"
+    }
+  },
+  {
     "id": "liquid/d1-ultra",
     "name": "LiquidAI: d1-ultra",
     "context_length": 32768,
