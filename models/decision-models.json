@@ -128,11 +128,19 @@
     }
   },
   {
-    "id": "langchain/raven-1",
-    "name": "LangChain: Raven 1",
+    "id": "langchain/raven-1:free",
+    "name": "LangChain: raven-1 (free)",
     "context_length": 5000000,
     "pricing": {
-      "prompt": "0.0000000025"
+      "prompt": "0"
+    }
+  },
+  {
+    "id": "levanto/sage2",
+    "name": "Levanto: Sage 2",
+    "context_length": 32768,
+    "pricing": {
+      "prompt": "0.0000001"
     }
   },
   {
@@ -256,6 +264,14 @@
     }
   },
   {
+    "id": "perplexity/guardian-1-decider",
+    "name": "Perplexity: Guardian 1 Decider",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.00000002"
+    }
+  },
+  {
     "id": "perplexity/pplx-decider-flash-v1.2",
     "name": "Perplexity: Decider Flash V1.2",
     "context_length": 262144,
@@ -349,6 +365,14 @@
     "context_length": 262144,
     "pricing": {
       "prompt": "0.000000042"
+    }
+  },
+  {
+    "id": "typesafe/jev-1.16",
+    "name": "TypeSafe: Jev 1.16",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.000000021"
     }
   },
   {

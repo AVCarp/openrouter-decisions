@@ -350,8 +350,24 @@
     },
     {
       "provider": "openrouter-decisions",
-      "id": "langchain/raven-1",
-      "name": "LangChain: Raven 1",
+      "id": "langchain/raven-1:free",
+      "name": "LangChain: raven-1 (free)",
+      "capabilities": {
+        "questionTypes": [
+          "boolean",
+          "choice",
+          "score"
+        ],
+        "maxQuestions": 256,
+        "maxChoiceAlternatives": 255,
+        "maxScoreLevels": 10,
+        "confidence": "provider-specific"
+      }
+    },
+    {
+      "provider": "openrouter-decisions",
+      "id": "levanto/sage2",
+      "name": "Levanto: Sage 2",
       "capabilities": {
         "questionTypes": [
           "boolean",
@@ -606,6 +622,22 @@
     },
     {
       "provider": "openrouter-decisions",
+      "id": "perplexity/guardian-1-decider",
+      "name": "Perplexity: Guardian 1 Decider",
+      "capabilities": {
+        "questionTypes": [
+          "boolean",
+          "choice",
+          "score"
+        ],
+        "maxQuestions": 256,
+        "maxChoiceAlternatives": 255,
+        "maxScoreLevels": 10,
+        "confidence": "provider-specific"
+      }
+    },
+    {
+      "provider": "openrouter-decisions",
       "id": "perplexity/pplx-decider-flash-v1.2",
       "name": "Perplexity: Decider Flash V1.2",
       "capabilities": {
@@ -798,6 +830,22 @@
     },
     {
       "provider": "openrouter-decisions",
+      "id": "typesafe/jev-1.16",
+      "name": "TypeSafe: Jev 1.16",
+      "capabilities": {
+        "questionTypes": [
+          "boolean",
+          "choice",
+          "score"
+        ],
+        "maxQuestions": 256,
+        "maxChoiceAlternatives": 255,
+        "maxScoreLevels": 10,
+        "confidence": "provider-specific"
+      }
+    },
+    {
+      "provider": "openrouter-decisions",
       "id": "upstage/solar-decide",
       "name": "Upstage: Solar Decide",
       "capabilities": {
@@ -829,5 +877,5 @@
       }
     }
   ],
-  "version": "0.1.33"
+  "version": "0.1.34"
 }
