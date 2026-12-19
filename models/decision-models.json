@@ -48,6 +48,14 @@
     }
   },
   {
+    "id": "celeris/celeris-1.1-decision",
+    "name": "Celeris: Celeris 1.1 Decision",
+    "context_length": 131072,
+    "pricing": {
+      "prompt": "0.000000004"
+    }
+  },
+  {
     "id": "cloudflare/clairic",
     "name": "Cloudflare: Clairic",
     "context_length": 65536,
@@ -137,7 +145,7 @@
   },
   {
     "id": "levanto/sage2",
-    "name": "Levanto: Sage 2",
+    "name": "Levanto: Sage2",
     "context_length": 32768,
     "pricing": {
       "prompt": "0.0000001"
