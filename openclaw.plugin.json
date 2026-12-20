@@ -526,38 +526,6 @@
     },
     {
       "provider": "openrouter-decisions",
-      "id": "nace-ai/drex-max",
-      "name": "Nace.AI: Drex Max",
-      "capabilities": {
-        "questionTypes": [
-          "boolean",
-          "choice",
-          "score"
-        ],
-        "maxQuestions": 256,
-        "maxChoiceAlternatives": 255,
-        "maxScoreLevels": 10,
-        "confidence": "provider-specific"
-      }
-    },
-    {
-      "provider": "openrouter-decisions",
-      "id": "nace-ai/drex-max-finance",
-      "name": "Nace.AI: Drex Max Finance",
-      "capabilities": {
-        "questionTypes": [
-          "boolean",
-          "choice",
-          "score"
-        ],
-        "maxQuestions": 256,
-        "maxChoiceAlternatives": 255,
-        "maxScoreLevels": 10,
-        "confidence": "provider-specific"
-      }
-    },
-    {
-      "provider": "openrouter-decisions",
       "id": "nace-ai/drex-max-v2",
       "name": "Nace.AI: Drex Max v2",
       "capabilities": {
@@ -893,5 +861,5 @@
       }
     }
   ],
-  "version": "0.1.35"
+  "version": "0.1.36"
 }
