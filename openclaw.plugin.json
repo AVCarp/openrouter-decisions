@@ -782,22 +782,6 @@
     },
     {
       "provider": "openrouter-decisions",
-      "id": "togethercomputer/tev1-4b-experimental",
-      "name": "Together: Tev1 4B Experimental",
-      "capabilities": {
-        "questionTypes": [
-          "boolean",
-          "choice",
-          "score"
-        ],
-        "maxQuestions": 256,
-        "maxChoiceAlternatives": 255,
-        "maxScoreLevels": 10,
-        "confidence": "provider-specific"
-      }
-    },
-    {
-      "provider": "openrouter-decisions",
       "id": "typesafe/jev-1.13",
       "name": "TypeSafe: Jev 1.13",
       "capabilities": {
@@ -877,5 +861,5 @@
       }
     }
   ],
-  "version": "0.1.37"
+  "version": "0.1.38"
 }

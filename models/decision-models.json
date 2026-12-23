@@ -68,7 +68,7 @@
     "name": "Cloudflare: Clef",
     "context_length": 65537,
     "pricing": {
-      "prompt": "0.000000192"
+      "prompt": "0.00000024"
     }
   },
   {
@@ -341,14 +341,6 @@
     "context_length": 393216,
     "pricing": {
       "prompt": "0.00000002"
-    }
-  },
-  {
-    "id": "togethercomputer/tev1-4b-experimental",
-    "name": "Together: Tev1 4B Experimental",
-    "context_length": 32768,
-    "pricing": {
-      "prompt": "0.000000042"
     }
   },
   {
