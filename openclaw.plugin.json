@@ -606,22 +606,6 @@
     },
     {
       "provider": "openrouter-decisions",
-      "id": "perplexity/pplx-decider-flash-v1.2",
-      "name": "Perplexity: Decider Flash V1.2",
-      "capabilities": {
-        "questionTypes": [
-          "boolean",
-          "choice",
-          "score"
-        ],
-        "maxQuestions": 256,
-        "maxChoiceAlternatives": 255,
-        "maxScoreLevels": 10,
-        "confidence": "provider-specific"
-      }
-    },
-    {
-      "provider": "openrouter-decisions",
       "id": "perplexity/pplx-decider-flash-v1.3:free",
       "name": "Perplexity: Decider Flash V1.3 (free)",
       "capabilities": {
@@ -845,5 +829,5 @@
       }
     }
   ],
-  "version": "0.1.39"
+  "version": "0.1.40"
 }

@@ -256,14 +256,6 @@
     }
   },
   {
-    "id": "perplexity/pplx-decider-flash-v1.2",
-    "name": "Perplexity: Decider Flash V1.2",
-    "context_length": 262144,
-    "pricing": {
-      "prompt": "0.00000001"
-    }
-  },
-  {
     "id": "perplexity/pplx-decider-flash-v1.3:free",
     "name": "Perplexity: Decider Flash V1.3 (free)",
     "context_length": 262144,
