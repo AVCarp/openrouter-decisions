@@ -366,8 +366,8 @@
     },
     {
       "provider": "openrouter-decisions",
-      "id": "langchain/raven-1:free",
-      "name": "LangChain: raven-1 (free)",
+      "id": "langchain/raven-1",
+      "name": "LangChain: raven-1",
       "capabilities": {
         "questionTypes": [
           "boolean",
@@ -829,5 +829,5 @@
       }
     }
   ],
-  "version": "0.1.40"
+  "version": "0.1.41"
 }
